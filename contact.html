@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Student Name" />
+    <meta
+      name="description"
+      content="Urban Gardening - guides, projects and plant picks for small spaces."
+    />
+    <meta
+      name="keywords"
+      content="urban gardening, plants, guides, tools, projects"
+    />
+    <title>Contact - Urban Gardening</title>
+    <link rel="icon" href="images/favicon-32x32.png" sizes="32x32" />
+    <link rel="icon" href="images/favicon-16x16.png" sizes="16x16" />
+    <link rel="stylesheet" href="css/styles.css" type="text/css" />
+    
+  </head>
+
+  <body>
+    <header class="site-header">
+      <section class="bar">
+        <a class="brand" href="index.html">
+          <img
+            src="images/header_logo.png"
+            alt="Urban Gardening logo"
+            title="Urban Gardening logo"
+          />
+        </a>
+        
+        <input type="checkbox" id="nav-toggle" class="nav-toggle">
+
+        <label for="nav-toggle" class="menu-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <nav class="nav">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="plants.html">Plants</a></li>
+            <li><a href="guides.html">Guides</a></li>
+            <li><a href="tools.html">Tools</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+      </section>
+    </header>
+
+    <section class="hero" aria-label="Contact banner">
+      <figure class="hero-media">
+        <img
+          class="banner"
+          src="images/contact-banner.png"
+          alt="Contact banner"
+          title="Contact banner"
+        />
+        <figcaption>Contact banner</figcaption>
+      </figure>
+      <article class="hero-text">
+        <h1 class="title">Contact</h1>
+        <p class="tag">We'd Love to Hear From You</p>
+      </article>
+    </section>
+
+    <main>
+      <section>
+        <h2 class="section-title">
+          Got any questions? We'd Love to Hear From You
+        </h2>
+        <p class="intro">
+          We'd love to hear from you! Whether you're curious about starting your
+          first balcony garden, need advice on composting in small spaces, or
+          want to collaborate on a community project, our team is here to help.
+          Fill out the form below and we'll get back to you as soon as possible!
+        </p>
+      </section>
+
+      <section class="contact-wrap">
+        <form action="#" method="post" id="contact-form">
+          <fieldset>
+            <legend>Send us a message</legend>
+            <label for="salutation">Salutation</label>
+            <select id="salutation" name="salutation">
+              <option>Mr</option>
+              <option>Mrs</option>
+              <option>Ms</option>
+            </select>
+
+            <label for="name">Your name</label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              placeholder="Your name"
+              required
+            />
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="you@example.com"
+              required
+            />
+            <label for="phone">Phone number</label>
+            <input
+              id="phone"
+              name="phone"
+              type="tel"
+              placeholder="+31 6 12345678"
+            />
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" required />
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+            <input type="submit" value="Send" />
+          </fieldset>
+        </form>
+
+        <figure>
+          <img
+            src="images/contact.png"
+            alt="Contact image"
+            title="Contact image"
+          />
+          <figcaption>Contact image</figcaption>
+        </figure>
+      </section>
+
+      <section class="toast" id="toast" role="status" aria-live="polite">
+        your message has been sent!
+      </section>
+    </main>
+
+    <!-- toast message -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        var form = document.getElementById("contact-form");
+        var toast = document.getElementById("toast");
+        if (form) {
+          form.addEventListener("submit", function (e) {
+            e.preventDefault();
+            toast.style.display = "block";
+            setTimeout(function () {
+              toast.style.display = "none";
+              form.reset();
+            }, 1800);
+          });
+        }
+      });
+    </script>
+
+    <footer class="site-footer">
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="plants.html">Plants</a></li>
+          <li><a href="guides.html">Guides</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="copyright">© 2025 BalcoBloom. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
