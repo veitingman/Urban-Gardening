@@ -1,5 +1,5 @@
 Student name: Veit Leon Wolff
 Student number: 744932
 Student class: HAIT25FT1C
-GitHub Repository: your github repository URL
-GitHub Pages URL: your github pages URL
+GitHub Repository: https://github.com/veitingman/Urban-Gardening
+GitHub Pages URL: https://veitingman.github.io/Urban-Gardening/index.html
