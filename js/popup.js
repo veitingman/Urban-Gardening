@@ -1,5 +1,3 @@
-console.log("cookie-modal.js loaded ✅");
-
 document.addEventListener('DOMContentLoaded', function () {
   const modal = document.getElementById('cookie-modal');
   if (!modal) return;
